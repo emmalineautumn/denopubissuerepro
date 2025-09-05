@@ -1,0 +1,9 @@
+{
+  "name": "@bearmetal/denopubissuerepro",
+  "version": "0.0.1",
+  "description": "<description>",
+  "exports": {
+    ".": "./mod.ts"
+  },
+  "license": "MIT"
+}

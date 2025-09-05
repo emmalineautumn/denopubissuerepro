@@ -1,0 +1,1 @@
+export interface thing { a: string, b: number };
