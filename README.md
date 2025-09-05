@@ -19,6 +19,7 @@ import Bad from "./class-bad.ts";
        ~~~
     at file:///home/emma/repos/denopubissuerepro/mod.ts:3:8
 ```
+Note: the presence of --allow-dirty and --dry-run have no bearing on the result
 
 ## Workarounds
 
