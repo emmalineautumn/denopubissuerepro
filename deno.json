@@ -1,9 +1,12 @@
 {
-  "name": "@bearmetal/denopubissuerepro",
+  "name": "<package-name>",
   "version": "0.0.1",
   "description": "<description>",
   "exports": {
     ".": "./mod.ts"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "tasks": {
+    "breakme": "deno publish --allow-dirty --dry-run"
+  }
 }
